@@ -1,0 +1,26 @@
+{
+  "id": "/",
+  "name": "Gia Phả Dòng Tộc Họ Lê",
+  "short_name": "Gia Phả Họ Lê",
+  "description": "Ứng dụng quản lý và tra cứu gia phả dòng tộc Họ Lê (Miền Trung)",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#fdf8ef",
+  "theme_color": "#991b1b",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
