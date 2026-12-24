@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none">
+  <defs>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8d463"/>
+      <stop offset="50%" stop-color="#c98a12"/>
+      <stop offset="100%" stop-color="#8c5405"/>
+    </linearGradient>
+    <linearGradient id="crimson" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#b91c1c"/>
+      <stop offset="100%" stop-color="#6b0f12"/>
+    </linearGradient>
+  </defs>
+  <!-- Mây ngũ sắc chầu thư -->
+  <path d="M18 118 C32 104, 52 104, 62 114 C70 105, 88 106, 94 118 C82 126, 40 128, 18 118 Z" fill="url(#gold)" opacity="0.28"/>
+  <path d="M152 136 C168 122, 194 122, 208 132 C218 124, 232 128, 234 138 C216 146, 174 146, 152 136 Z" fill="url(#gold)" opacity="0.25"/>
+
+  <!-- Đuôi Phượng Hoàng uốn lượn mềm mại phía phải -->
+  <path d="M126 90 C158 76, 190 52, 226 30 C208 58, 182 82, 146 98 Z" fill="url(#crimson)" stroke="url(#gold)" stroke-width="2"/>
+  <path d="M132 96 C168 88, 202 74, 234 62 C210 86, 180 102, 142 108 Z" fill="url(#gold)" stroke="#7c2d12" stroke-width="1.4"/>
+  <path d="M128 104 C162 106, 196 106, 228 96 C202 118, 170 126, 134 118 Z" fill="url(#crimson)" stroke="url(#gold)" stroke-width="1.8"/>
+  <path d="M120 112 C148 122, 180 132, 212 128 C186 142, 150 144, 118 124 Z" fill="url(#gold)" opacity="0.9"/>
+  <!-- Mắt lông công vàng ở chóp đuôi -->
+  <circle cx="218" cy="36" r="5" fill="#f8d463" stroke="#8b1a1a" stroke-width="1.6"/>
+  <circle cx="226" cy="65" r="4.5" fill="#8b1a1a" stroke="#f8d463" stroke-width="1.5"/>
+  <circle cx="220" cy="99" r="5" fill="#f8d463" stroke="#8b1a1a" stroke-width="1.6"/>
+
+  <!-- Cánh Phượng Hoàng dang rộng thanh cao -->
+  <path d="M98 78 C114 36, 146 14, 184 12 C170 36, 154 54, 134 66 C152 54, 174 44, 192 42 C174 62, 150 76, 122 86 Z" fill="url(#crimson)" stroke="url(#gold)" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M104 72 C120 44, 142 28, 168 24 C154 44, 136 58, 118 70 Z" fill="url(#gold)" opacity="0.85"/>
+  <path d="M84 82 C92 50, 114 28, 142 22 C132 44, 118 62, 98 84 Z" fill="url(#gold)" stroke="#8b1a1a" stroke-width="1.5"/>
+
+  <!-- Thân & cổ Phượng vươn cao chầu về bên trái -->
+  <path d="M60 44 C70 34, 86 38, 92 54 C96 66, 108 78, 132 88 C126 106, 106 116, 86 112 C68 108, 60 92, 66 76 C70 64, 66 54, 56 50 Z" fill="url(#crimson)" stroke="url(#gold)" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M74 68 C82 82, 96 94, 116 98 C104 106, 86 106, 76 96 C70 88, 70 76, 74 68 Z" fill="url(#gold)" opacity="0.88"/>
+
+  <!-- Đầu, mào Phượng & mỏ hướng trái -->
+  <path d="M58 46 C48 44, 42 48, 34 54 C44 54, 50 54, 58 54 Z" fill="url(#gold)" stroke="#7c2d12" stroke-width="1.3"/>
+  <path d="M56 42 C64 24, 78 16, 94 16 C82 26, 76 34, 72 42 Z" fill="url(#gold)" stroke="#8b1a1a" stroke-width="1.4"/>
+  <path d="M62 38 C72 22, 90 12, 108 10 C94 22, 86 30, 78 40 Z" fill="url(#crimson)" stroke="url(#gold)" stroke-width="1.3"/>
+  <circle cx="58" cy="48" r="2.6" fill="#fef3c7" stroke="#450a0a" stroke-width="1.2"/>
+
+  <!-- Chân Phượng -->
+  <path d="M90 112 L84 130 M84 130 L74 132 M84 130 L84 138 M84 130 L94 134" stroke="url(#gold)" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M104 110 L102 128 M102 128 L94 132 M102 128 L104 136 M102 128 L112 132" stroke="url(#gold)" stroke-width="2.4" stroke-linecap="round"/>
+</svg>
