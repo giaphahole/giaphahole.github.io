@@ -1,0 +1,3 @@
+# Gia phả nội bộ dòng tộc Họ Lê — cấm toàn bộ máy tìm kiếm (Google, Bing) & bot AI thu thập tên tuổi thành viên.
+User-agent: *
+Disallow: /
