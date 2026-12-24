@@ -1,0 +1,41 @@
+name: Supabase Keep-Alive
+
+# Chống ngủ đông tự động cho Supabase Free Tier (chạy mỗi 3 ngày lúc 02:00 UTC / 09:00 giờ VN).
+# Tự động lấy khóa công khai (publishable anon key) từ gói web hoặc GitHub Secrets — không cần cấu hình tay!
+on:
+  schedule:
+    - cron: '0 2 */3 * *'
+  push:
+    paths:
+      - '.github/workflows/supabase-keepalive.yml'
+  workflow_dispatch:
+
+jobs:
+  ping-supabase:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout deployed bundle
+        uses: actions/checkout@v4
+
+      - name: Wake & query Supabase PostgreSQL
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
+        run: |
+          URL="${SUPABASE_URL:-https://ycgvrpoqhtrhebvntfgs.supabase.co}"
+          KEY="${SUPABASE_ANON_KEY:-}"
+          if [ -z "$KEY" ]; then
+            KEY=$(grep -hoE 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9\.[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+' assets/index-*.js 2>/dev/null | head -n 1 || true)
+          fi
+          if [ -z "$KEY" ]; then
+            echo "Không tìm thấy anon key trong Secrets hoặc assets/index-*.js"
+            exit 1
+          fi
+          CODE=$(curl -s -o /dev/null -w "%{http_code}" \
+            -H "apikey: $KEY" \
+            -H "Authorization: Bearer $KEY" \
+            "${URL%/}/rest/v1/app_settings?select=id&limit=1")
+          echo "Supabase Keep-Alive HTTP status: $CODE"
+          if [ "$CODE" -ge 500 ] || [ "$CODE" -eq 0 ]; then
+            exit 1
+          fi
